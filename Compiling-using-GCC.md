@@ -1,4 +1,4 @@
-Easiest way to compile in *nix (Linux, OS X, freeBSD,...) is using [GCC](GNU-Compiler-Collection). to compile using GCC run this command in terminal:
+Easiest way to compile in *nix (Linux, OS X, freeBSD,...) is using [GCC](GNU-Compiler-Collection). after [installing GCC](Install-GCC), to compile run this command in terminal:
 ```bash
 g++ -o "executable_name" "code_file.cpp"
 ```
