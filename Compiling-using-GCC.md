@@ -9,7 +9,7 @@ g++ -Wall "code_file.cpp"
 For example lets compile ```hello_func.cpp```.
 first head to the working directory. like this:
 ```bash
-cd projects/cpp-examples/mabani/
+cd projects/Magnificent-University-Projects/101-Fundamentals/
 ```
 then compile!
 ```bash
