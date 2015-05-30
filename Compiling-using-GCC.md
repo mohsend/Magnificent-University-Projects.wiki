@@ -25,3 +25,7 @@ if you want to give your executable an specific name, use the ```-o``` flag:
 ```bash
 g++ -Wall -o "test" "hello_func.cpp"
 ```
+and to run:
+```bash
+./test
+```
