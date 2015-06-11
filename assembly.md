@@ -1,14 +1,20 @@
 ﻿#مراحل ساختن برنامه های اسمبلی:
+
 ```edit prog.asm````
 	prog.asm
+	
 ```masm prog.asm /l /c```
 	prog.obj prog.lst prog.sbr
+	
 ```link prog.obj /map```
 	prog.exe prog.map
+	
 ```bscmake prog.sbr```
 	prog.bsc
+	
 ```cref prog.bsc, prog.crf```
 	prog.crf
+	
 توضیح هر فایل#
 ##.asm
 فایل  کد اسمبلی. این فایل ASCII کدی است که برنامه نویس با استفاده از یک ادیتور می‌نویسد.
