@@ -40,9 +40,9 @@ prog.crf
 <p dir="rtl">
 این فایل متنی حاوی لیستی از گروه ها در برنامه همراه آدرس کامل شروع، آدرس پایان، طول، نام گروه و کلاس است.
 بعد از آن دو لیست از پابلیک سیمبل ها قرار گرفته که در یک لیست بر اساس نام مرتب شده اند و در دیگری بر اساس مقدار (آدرس). در این لیست ها آدرس کامل و نام پابلیک ها نوشته شده.
-
-[Source](https://msdn.microsoft.com/en-us/library/k7xkk3e2.aspx)
 </p>
+[Source](https://msdn.microsoft.com/en-us/library/k7xkk3e2.aspx)
+
 ##.exe
 <p dir="rtl">
 این فایل برنامه اجرایی است و می‌توان آن را در ماکروسافت داس اجرا کرد. این فایل با لینک کردن فایل آبجکت تولید می‌شود.
@@ -55,5 +55,6 @@ prog.crf
 ##.crf / .ref
 <p dir="rtl">
 در این فایل متنی لیبل ها، فایل و خط ای که در کد آن لیبل استفاده شده، نوشته شده است. خط ای که لیبل در آن تعریف شده با علامت شارپ مشخص شده.
-[Source](ftp://ftp.ecs.csus.edu/dahlquist/MASM/MASM615/BIN/CREF.DOC)
 </p>
+
+[Source](ftp://ftp.ecs.csus.edu/dahlquist/MASM/MASM615/BIN/CREF.DOC)
