@@ -56,5 +56,4 @@ prog.crf
 <p dir="rtl">
 در این فایل متنی لیبل ها، فایل و خط ای که در کد آن لیبل استفاده شده، نوشته شده است. خط ای که لیبل در آن تعریف شده با علامت شارپ مشخص شده.
 </p>
-
 [Source](ftp://ftp.ecs.csus.edu/dahlquist/MASM/MASM615/BIN/CREF.DOC)
