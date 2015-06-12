@@ -1,22 +1,32 @@
 ﻿#مراحل ساختن برنامه های اسمبلی:
 
-```edit prog.asm```
+```
+edit prog.asm
+```
 
 	prog.asm
 	
-```masm prog.asm /l /c```
+```
+masm prog.asm /l /c
+```
 
 	prog.obj prog.lst prog.sbr
 	
-```link prog.obj /map```
+```
+link prog.obj /map
+```
 
 	prog.exe prog.map
 	
-```bscmake prog.sbr```
+```
+bscmake prog.sbr
+```
 
 	prog.bsc
 	
-```cref prog.bsc, prog.crf```
+```
+cref prog.bsc, prog.crf
+```
 
 	prog.crf
 	
